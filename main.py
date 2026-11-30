@@ -8,7 +8,7 @@ and production is the one keeping the logs. One line, under 140 chars.
 import os
 import stat
 
-JOKE = "All 412 tests passed in CI. Production disagreed \u2014 and production keeps the logs."
+JOKE = "All 412 tests passed in CI. Production disagreed. Production keeps the logs."
 
 OUTPUT_DIR = "/output"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
