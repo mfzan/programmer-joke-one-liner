@@ -18,7 +18,6 @@ def main() -> None:
     text = JOKE.strip()
     assert 1 <= len(text) <= 140, f"entry must be 1-140 chars, got {len(text)}"
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    os.chmod(OUTPUT_DIR, 0o755)
     with open(OUTPUT_FILE, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(text + "\n")
     os.chmod(OUTPUT_FILE, 0o644)
